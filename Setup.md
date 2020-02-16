@@ -38,6 +38,11 @@ Inviting the bot is easy. Just head back to the application page on https://disc
 Launching the bot is easy as well, just type the following command into the command prompt:
 ```npm start```
 
+# Hosting 24/7
+You might notice that when you close command prompt, qbot stops running. This is because you have not setup hosting yet. Once you have ensured that qbot works while command prompt is open, continue on to the [Hosting](https://github.com/yogurtsyum/qbot/wiki/Hosting) page.
+
+Note: The proper way to stop qbot is by typing Ctrl+C in the command prompt and then closing it.
+
 # Thanks for reading!
 While you are at it, please join my Discord and subscribe to my channel! ❤️ 
 Discord: https://discord.gg/5T3Ed83
