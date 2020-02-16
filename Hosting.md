@@ -1,3 +1,5 @@
+If you haven't already, please do the [Setup](https://github.com/yogurtsyum/qbot/wiki/Setup) page first.
+
 # Steps:
 1) Login
 2) Make a new project with any of the 3 templates.
