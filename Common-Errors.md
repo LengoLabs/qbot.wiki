@@ -16,3 +16,6 @@ Make sure your role numbers go up by one the higher the role is.
 ![Example](https://i.gyazo.com/9dd62a254091934f4adf119d3decb938.png)
 
 This can also mean you are trying to demote someone who is already at the lowest rank.
+
+# Thanks for reading!
+While you are at it, please join my Discord and subscribe to my channel! ❤️ Discord: https://discord.gg/5T3Ed83 Youtube: https://www.youtube.com/channel/UCscJQWFAvn2Mus-ykslGrFg If you need any help, there are a ton of helpful people on my Discord that can help you out.
