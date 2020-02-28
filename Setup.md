@@ -7,11 +7,11 @@ Next, you must download the qbot code. To do this, head to https://github.com/yo
 
 # Download the required modules.
 To install the modules that qbot depends on, open a command prompt in the qbot folder and type the following command.
-```npm install discord.js noblox.js chalk figlet inquirer```
+```npm install```
 
 # Launch the installer.
 To do this, open a command prompt in the qbot folder and type the following command.
-```npm run setup```
+```node installer.js```
 You will then be asked a few questions that will help qbot work. Here is a list of them and how to find the answers:
 
 ## 1. What are you using this tool to do?
@@ -36,7 +36,7 @@ Inviting the bot is easy. Just head back to the application page on https://disc
 
 # Launch the bot.
 Launching the bot is easy as well, just type the following command into the command prompt:
-```npm start```
+```node index.js```
 
 # Hosting 24/7
 You might notice that when you close command prompt, qbot stops running. This is because you have not setup hosting yet. Once you have ensured that qbot works while command prompt is open, continue on to the [Hosting](https://github.com/yogurtsyum/qbot/wiki/Hosting) page.
