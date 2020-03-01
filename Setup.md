@@ -54,7 +54,7 @@ Next, run this command in the Glitch console: `mv ./qbot/* ./`
 
 ![What to type](https://i.gyazo.com/fd46948a1ed947e3b4d7a81745b64162.png)
 
-Congratulations! You have officially installed qbot onto your Glitch project. Now continue with the following instructions to set it up.
+Congratulations! You have officially installed qbot onto your Glitch project. Type `refresh` into the Glitch console to sync your changes with the editor. Then continue with the following instructions to set it up.
 
 # Launch the installer.
 To do this, type this in the Glitch console: `node installer.js`
