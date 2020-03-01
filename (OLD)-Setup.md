@@ -1,3 +1,6 @@
+# This is an old instructions page.
+There are new instructions here: [https://github.com/yogurtsyum/qbot/wiki/Setup](https://github.com/yogurtsyum/qbot/wiki/Setup).
+
 # Install node.js if you haven't.
 First, you must install node.js at https://nodejs.org/ if you haven't already installed it before. Make sure you have restarted your computer when you are done installing it.
 
