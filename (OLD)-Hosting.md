@@ -1,3 +1,6 @@
+# This is an old instructions page.
+There are new instructions here: [https://github.com/yogurtsyum/qbot/wiki/Setup](https://github.com/yogurtsyum/qbot/wiki/Setup).
+
 If you haven't already, please do the [Setup](https://github.com/yogurtsyum/qbot/wiki/Setup) page first.
 
 # Steps:
