@@ -61,7 +61,7 @@ To do this, type this in the Glitch console: `node installer.js`
 
 ![Example](https://i.gyazo.com/5900928e95e61aa13df7f1cd0983d6cd.png)
 
-You will then be asked a few questions to configure qbot. Follow the instructions below for each question.
+You will then be asked a few questions to configure qbot. Follow the instructions below for each question and use the arrow and enter keys to navigate the installer.
 
 ## 1. What are you using this tool to do?
 Select "Setup qbot for the first time."
