@@ -106,7 +106,7 @@ What do you want the maximum rank number that qbot can rank to, to be? It can't 
 If you don't want a log channel, type "false". Otherwise, follow the following instructions to set a log channel.  
 To do this you will need to first enable Developer Mode if it isn't already by first going into User Settings.
 
-![How to do that](https://i.gyazo.com/f926b934f9fae531cffddc192803f146.png)
+![How to do that](https://i.gyazo.com/a64f499dee65e5ae03d408658accd54e.png)
 
 Then go to Appearance on the left sidebar.
 
