@@ -112,7 +112,11 @@ Then go to Appearance on the left sidebar.
 
 ![What to click](https://i.gyazo.com/6562a46e4197ea4964af2f994345dd15.png)
 
-Next, right click on the channel you'd like qbot to log ranking actions in and click Copy ID.
+Next, enable "Developer Mode" at the bottom.
+
+![What to click](https://i.gyazo.com/b8d0de9060355795217428558bd3a6c3.png)
+
+Next, exit out of settings right click on the channel you'd like qbot to log ranking actions in and click Copy ID.
 
 ![What to click](https://i.gyazo.com/185225fded6e3a7eeba6936c08ebc46f.png)
 ## 8. What is the Discord shout channel ID?
