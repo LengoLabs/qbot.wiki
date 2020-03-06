@@ -7,9 +7,6 @@ Go back to the application page on the developer portal and make sure you are co
 ## Bad cookie.
 Get a new cookie for your Roblox bot and this time do not press sign out of the account. Just close the tab and put the cookie into the config either manually or through the installer (select update the cookie when it asks what you are using this tool to do). Once the bot has started if you go back to the Roblox website you will be on the login page where you can continue to use Roblox normally.
 
-## Cannot find module.
-This means that you forgot the step where you have to download all of the required modules in [How to setup qbot](/en-us/article/how-to-setup-qbot-1qcuyq3/).
-
 ## Error: 400 The roleset is invaid or does not exist.
 Make sure your role numbers go up by one the higher the role is.
 
