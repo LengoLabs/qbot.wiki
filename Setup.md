@@ -40,15 +40,11 @@ Select "Full Page Console".
 
 ![What to click](https://i.gyazo.com/f8006e712a58cd2eaee8bc2a3429a2db.png)
 
-Now, you are ready to install qbot onto your Glitch project. There are 2 versions of qbot you can install. The beta version and the latest version.
+Now, you are ready to install qbot onto your Glitch project. There is only 1 version of qbot you can install right now, which is the latest version.
 
-If you want to install the latest version, run this in the Glitch console: `git clone https://github.com/yogurtsyum/qbot.git`
+To install the latest version, run this in the Glitch console: `git clone https://github.com/yogurtsyum/qbot.git`
 
 ![What to type](https://i.gyazo.com/e05b060abb319ab1c8bab6b3951a0bb1.png)
-
-If you want to install the beta version, run this in the Glitch console: `git clone -b 5.1-beta https://github.com/yogurtsyum/qbot.git`
-
-![What to type](https://i.gyazo.com/12bebff70a6af7ccde13bc87e03d8364.png)
 
 Next, run this command in the Glitch console: `mv ./qbot/* ./`
 
