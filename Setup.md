@@ -159,23 +159,6 @@ Set the "URL (or IP)" to this: `https://PROJECT_NAME.glitch.me` and replace `PRO
 
 On the right, under "Select Alert Contacts To Notify", you can choose a way for UptimeRobot to notify you if the bot goes offline. Then, click "Create Monitor".
 
-Next, go into your index.js file on Glitch and place the following code before every other thing in the file.
-
-```
-const express = require('express');
-const app = express();
-
-app.get('/', (request, response) => {
-     response.sendStatus(200);
-});
-
-let listener = app.listen(process.env.PORT, () => {
-     console.log('Your app is currently listening on port: ' + listener.address().port);
-});
-```
-
-Now, head to the package.json file in Glitch, and click "Add Package" at the way top. Then type "express" and select "express".
-
 ![Example](https://i.gyazo.com/911c2db1171953fa50f0b39627cbaece.png)
 
 # Congratulations! qbot has been setup!
