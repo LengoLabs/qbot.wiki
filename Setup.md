@@ -159,8 +159,6 @@ Set the "URL (or IP)" to this: `https://PROJECT_NAME.glitch.me` and replace `PRO
 
 On the right, under "Select Alert Contacts To Notify", you can choose a way for UptimeRobot to notify you if the bot goes offline. Then, click "Create Monitor".
 
-![Example](https://i.gyazo.com/911c2db1171953fa50f0b39627cbaece.png)
-
 # Congratulations! qbot has been setup!
 Congratulations! You just set up an instance of qbot for yourself. Now, go test it out! If you encounter any issues, please do not hesitate to join our support server and ask for support. We will be happy to help you resolve the issue.  
 Support Server: https://discord.gg/5T3Ed83
