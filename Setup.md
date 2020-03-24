@@ -86,7 +86,11 @@ Then click Yes, do it.
 
 ![What to click](https://i.gyazo.com/2bb4da3f0e990fa3e0471792076e0e40.png)
 
-You now have a bot account! The next step you have to do is copy the token. To do this, click Copy under Click to Reveal Token - please note that by sharing this with qbot, you are giving the qbot code full access to the bot account you just created. Never share your token with anyone! It gives them full access to your bot account. 
+You now have a bot account! Now make sure you **disable** Public Bot so only you can add the bot to a server.
+
+![Example](https://i.gyazo.com/f18e30f510204a91f8f36b72553b749a.png)
+
+The next step you have to do is copy the token. To do this, click Copy under Click to Reveal Token - please note that by sharing this with qbot, you are giving the qbot code full access to the bot account you just created. Never share your token with anyone! It gives them full access to your bot account. 
 
 ![What to click](https://i.gyazo.com/a6f0d065d94470b965b7e36fc4eb144f.png)
 
