@@ -34,11 +34,15 @@ Every time you click Delete, you will be asked if you want to delete the file. S
 
 Now, head to the bottom left of the screen and select "Tools".
 
-![What to click](https://i.gyazo.com/677da5a5c1c9a9d894f6870c2a9aa059.png)
+![What to click](https://i.gyazo.com/843d3f1a7016c963b8be95ed493f0f0f.png)
 
-Select "Full Page Console".
+Select "Terminal".
 
-![What to click](https://i.gyazo.com/f8006e712a58cd2eaee8bc2a3429a2db.png)
+![What to click](https://i.gyazo.com/ea175a2796c013ff171145237a1be5cb.png)
+
+Then select "Full Page Terminal".
+
+![What to click](https://i.gyazo.com/74ff38c68d5b6d5d831ca599a9d4b6c8.png)
 
 Now, you are ready to install qbot onto your Glitch project. There is only 1 version of qbot you can install right now, which is the latest version.
 
