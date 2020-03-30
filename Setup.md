@@ -20,10 +20,8 @@ This is an important step, so make sure it looks like this:
 
 ![Example](https://i.gyazo.com/7fbbd8b55d5213848a8d390d4def56f1.png)
 
----
-__**IMPORTANT**__ There is currently a Glitch bug where some projects appear private but actually are not. Please double check your project is public by refreshing your page through your browser (click the circle arrow button to the left of the address bar) and double check by the "Share" button on the Glitch editor that there is a yellow padlock. If there isn't, head to `https://glitch.com/~PROJECT_NAME` (and replace PROJECT_NAME in the URL to the project name that shows at the top left of the Glitch editor) and click on the padlock until it shows as a __locked__ padlock. When you hover it, it should say "Only members can view code".   
-   
-If you need help with this, please join our support server ([https://discord.gg/mhWKtsz](https://discord.gg/mhWKtsz)) or try again when this bug is fixed.
+---   
+__**IMPORTANT**__ There is currently a Glitch bug where some projects appear private but actually are not. Please double check your project is public by refreshing your page through your browser (click the circle arrow button to the left of the address bar) and double check by the "Share" button on the Glitch editor that there is a yellow padlock. If there isn't, head to `https://glitch.com/~PROJECT_NAME` (and replace PROJECT_NAME in the URL to the project name that shows at the top left of the Glitch editor) and click on the padlock until it shows as a __locked__ padlock. When you hover it, it should say "Only members can view code". If you need help with this, please join our support server ([https://discord.gg/mhWKtsz](https://discord.gg/mhWKtsz)) or try again when this bug is fixed.   
 ---
 
 And not this:
