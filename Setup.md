@@ -1,6 +1,3 @@
-This wiki is archived. The new wiki is available here: https://qbot.lengo.dev
----
-
 Welcome! These instructions include setup + hosting for qbot.
 
 # Create a glitch.com account.
