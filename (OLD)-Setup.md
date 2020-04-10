@@ -1,4 +1,4 @@
-This wiki is archived. The latest version is available here: https://qbot.lengo.dev
+This wiki is archived. The new wiki is available here: https://qbot.lengo.dev
 ---
 
 # This is an old instructions page.
