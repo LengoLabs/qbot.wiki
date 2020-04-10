@@ -1,6 +1,3 @@
-This wiki is archived. The new wiki is available here: https://qbot.lengo.dev
----
-
 # This is an old instructions page.
 There are new instructions here: [https://github.com/yogurtsyum/qbot/wiki/Setup](https://github.com/yogurtsyum/qbot/wiki/Setup).
 
