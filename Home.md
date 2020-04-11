@@ -1,6 +1,3 @@
-This wiki is archived. The latest version is available here: https://qbot.lengo.dev
----
-
 Welcome to the qbot wiki!
 
 Click a page below to go to it:
