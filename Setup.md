@@ -48,7 +48,7 @@ Now, you are ready to install qbot onto your Glitch project. There is only 1 ver
 
 To install the latest version, run this in the Glitch console: `git clone https://github.com/yogurtsyum/qbot.git`
 
-![What to type](https://i.gyazo.com/e05b060abb319ab1c8bab6b3951a0bb1.png)
+![What to type](https://i.gyazo.com/ad388ac957270808f0a7ce86fea50d33.png)
 
 Next, run this command in the Glitch console: `mv ./qbot/* ./`
 
