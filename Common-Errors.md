@@ -17,7 +17,7 @@ This can also mean you are trying to demote someone who is already at the lowest
 # Thanks for reading!
 While you are at it, please join my Discord and subscribe to my channel! ❤️ 
 
-Discord: https://discord.gg/5T3Ed83
+Discord: https://discord.gg/mhWKtsz
 
 Youtube: https://www.youtube.com/channel/UCscJQWFAvn2Mus-ykslGrFg
 
