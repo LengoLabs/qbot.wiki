@@ -16,7 +16,7 @@ There are new instructions here: [https://github.com/yogurtsyum/qbot/wiki/Setup]
 # Thanks for reading!
 While you are at it, please join my Discord and subscribe to my channel! ❤️ 
 
-Discord: https://discord.gg/5T3Ed83
+Discord: https://discord.gg/mhWKtsz
 
 Youtube: https://www.youtube.com/channel/UCscJQWFAvn2Mus-ykslGrFg
 
