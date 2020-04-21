@@ -176,6 +176,6 @@ You can change your bot's activity by editing the `bot-status.json` file. First 
 
 # Thanks for reading!
 While you are at it, please join my Discord and subscribe to my channel! ❤️ 
-Discord: https://discord.gg/5T3Ed83
+Discord: https://discord.gg/mhWKtsz
 Youtube: https://www.youtube.com/channel/UCscJQWFAvn2Mus-ykslGrFg
 If you need any help, there are a ton of helpful people on my Discord that can help you out.
