@@ -1,3 +1,5 @@
+This wiki is archived. Please use the new one here: https://qbot.lengo.dev
+---
 # Common Errors
 If you get an error, you might want to see if it is on the list below because there might be instructions on how to fix it.
 
