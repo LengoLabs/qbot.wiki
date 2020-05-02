@@ -1,5 +1,3 @@
-This wiki is archived. Please use the new one here: https://qbot.lengo.dev
----
 Welcome to the qbot wiki!
 
 Click a page below to go to it:
