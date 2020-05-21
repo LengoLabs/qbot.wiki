@@ -177,13 +177,13 @@ On the right, under "Select Alert Contacts To Notify", you can choose a way for 
 
 ## 🎉 Congratulations! qbot has been setup!
 Congratulations! You just set up an instance of qbot for yourself. Now, go test it out! If you encounter any issues, please do not hesitate to join our support server and ask for support. We will be happy to help you resolve the issue.  
-Support Server: https://discord.gg/5T3Ed83
+Support Server: https://discord.gg/J47m7t4
 
 ## 🎮 Optional: Change your bot's activity.
 You can change your bot's activity by editing the `bot-status.json` file. First replace the `false` to `true` on the second line to enable the activity feature under the `activity` option. Then you can replace the `PLAYING` on the third line under the `activitytype` option to either `PLAYING`, `STREAMING`, `LISTENING`, or `WATCHING`. Then change the `Roblox` on the fourth line under the `activitytext` option to the activity text (playing ...). Finally, (only if you set `activitytype` to `STREAMING`) change the `https://twitch.tv/roblox` on the fifth line under the `activityurl` option to the URL of the Twitch stream.
 
 ## 📚 Thanks for reading!
 While you are at it, please subscribe to my Youtube channel. If you need any help with qbot, feel free to join my Discord server.   
-Discord: https://discord.gg/fwPFs9g   
+Discord: https://discord.gg/J47m7t4  
 Youtube: https://www.youtube.com/c/Lengo   
 If you need any help, there are a ton of helpful people on my Discord that can help you out.
