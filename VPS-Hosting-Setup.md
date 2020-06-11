@@ -115,6 +115,9 @@ Confirm the permissions you are giving the bot and click "Authorize" to add the 
 
 The bot is now in your server!
 
+## 🗺️ Change the port
+Head to the bottom of the `index.js` file and change the `process.env.PORT` variable to the port you'd like the bot to run on.
+
 ## 🌅 Launch the bot
 The bot should have automatically started through Glitch, but it will go offline soon if you don't do the next step.
 
