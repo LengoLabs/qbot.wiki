@@ -8,6 +8,9 @@ Begin by heading to your VPS' console and install the latest version of qbot by 
 
 Next, head to the qbot directory by running this command: `cd qbot`
 
+## 🔍 Download the dependencies.
+To do this, run the command `npm i` 
+
 ## 🚀 Launch the installer.
 To do this, run this command: `node installer.js`
 
