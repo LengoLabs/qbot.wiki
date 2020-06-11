@@ -119,7 +119,7 @@ The bot is now in your server!
 Head to the bottom of the `index.js` file and change the `process.env.PORT` variable to the port you'd like the bot to run on.
 
 ## 🌅 Launch the bot
-The bot should have automatically started through Glitch, but it will go offline soon if you don't do the next step.
+Start the bot with `node index.js`. You can also use an NPM Module like `pm2` to keep the bot online at all times.
 
 ## 🎉 Congratulations! qbot has been setup!
 Congratulations! You just set up an instance of qbot for yourself. Now, go test it out! If you encounter any issues, please do not hesitate to join our support server and ask for support. We will be happy to help you resolve the issue.  
