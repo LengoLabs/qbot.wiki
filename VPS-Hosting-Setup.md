@@ -116,7 +116,7 @@ Confirm the permissions you are giving the bot and click "Authorize" to add the 
 The bot is now in your server!
 
 ## 🗺️ Change the port
-Head to the bottom of the `index.js` file and change the `process.env.PORT` variable to the port you'd like the bot to run on.
+Head to the bottom of the `index.js` file and change the `process.env.PORT` variable to the port you'd like the bot to run on. You can also just remove the Express server.
 
 ## 🌅 Launch the bot
 Start the bot with `node index.js`. You can also use an NPM Module like `pm2` to keep the bot online at all times.
