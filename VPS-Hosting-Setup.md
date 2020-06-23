@@ -12,9 +12,7 @@ Next, head to the qbot directory by running this command: `cd qbot`
 To do this, run the command `npm i`.
 
 ## 🚀 Start editing the config.
-To do this, create the `.env` file by clicking the "Add file" icon to the right of "Files".
-
-![Example](https://i.gyazo.com/3fe59b407d0121976b9dc536a7212ba5.gif)
+To do this, create the `.env` file.
 
 Then, paste the text below into the file:
 
