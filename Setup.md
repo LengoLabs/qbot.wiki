@@ -31,7 +31,7 @@ Finally, delete the unnecessary qbot folder by clicking the 3 dots to the right 
 
 ![Example](https://i.gyazo.com/f215e2c2aefd11498092ea24a3a33505.gif)
 
-Congratulations! You have officially installed qbot onto your Glitch project. Continue with the instructions to set it up.
+Congratulations! You have officially installed qbot onto your repl. Continue with the instructions below to set it up.
 
 ## 🚀 Start editing the config.
 To do this, create the `.env` file by clicking the "Add file" icon to the right of "Files".
