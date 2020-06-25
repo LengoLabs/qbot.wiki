@@ -158,7 +158,7 @@ You can launch the bot by clicking "Run" at the top middle of the repl but it wi
 ## 🛏️ Setting up UptimeRobot
 To set up UptimeRobot, head to [https://uptimerobot.com/](https://uptimerobot.com/) and create an account or sign in. Then head to the dashboard. Select "Add New Monitor" at the top left and set "Monitor Type" to "HTTP(s)". You can set the "Friendly Name" to anything, although to be more organized, we recommend setting it to your bot's name.
 
-Set the "URL (or IP)" to this: `https://PROJECT_NAME--USERNAME.repl.me`. Replace the `PROJECT_NAME` in the URL with your repl's name (can be located at the near top left of the page). Replace the `USERNAME` in the URL with your repl.it username (chosen when you signed up).
+Set the "URL (or IP)" to this: `https://PROJECT_NAME--USERNAME.repl.co`. Replace the `PROJECT_NAME` in the URL with your repl's name (can be located at the near top left of the page). Replace the `USERNAME` in the URL with your repl.it username (chosen when you signed up).
 
 On the right, under "Select Alert Contacts To Notify", you can optionally choose a way for UptimeRobot to notify you if the bot goes offline. Then, click "Create Monitor".
 
