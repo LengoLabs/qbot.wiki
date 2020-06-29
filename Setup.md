@@ -162,7 +162,8 @@ You can launch the bot by clicking "Run" at the top middle of the repl but it wi
 <ins>Step 2: Type `?setup uptime`</ins> and answer the prompts. With this you can easily choose a channel for uptime and downtime notifications as well.
 
 <ins>Step 3: Stop & start the repl.it project</ins> To do this, head to the repl.it project, stop it and then start it again. Try to do this as soon as possible after you do step 2.   
-**To setup UptimeRobot, use the instructions below.**   
+
+**To setup UptimeRobot, use the instructions below.**
 To set up UptimeRobot, head to [https://uptimerobot.com/](https://uptimerobot.com/) and create an account or sign in. Then head to the dashboard. Select "Add New Monitor" at the top left and set "Monitor Type" to "HTTP(s)". You can set the "Friendly Name" to anything, although to be more organized, we recommend setting it to your bot's name.
 
 Set the "URL (or IP)" to this: `https://PROJECT_NAME--USERNAME.repl.co`. Replace the `PROJECT_NAME` in the URL with your repl's name (can be located at the near top left of the page). Replace the `USERNAME` in the URL with your repl.it username (chosen when you signed up).
