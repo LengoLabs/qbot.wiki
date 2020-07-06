@@ -177,6 +177,13 @@ Support Server: https://discord.gg/J47m7t4
 ## 🎮 Optional: Change your bot's activity.
 You can change your bot's activity by editing the `bot-status.json` file. First replace the `false` to `true` on the second line to enable the activity feature under the `activity` option. Then you can replace the `PLAYING` on the third line under the `activitytype` option to either `PLAYING`, `STREAMING`, `LISTENING`, or `WATCHING`. Then change the `Roblox` on the fourth line under the `activitytext` option to the activity text (playing ...). Finally, (only if you set `activitytype` to `STREAMING`) change the `https://twitch.tv/roblox` on the fifth line under the `activityurl` option to the URL of the Twitch stream.
 
+## 🔨 Discord API TOS
+Please also note that Discord has a TOS for its API: https://discord.com/developers/docs/legal
+
+This TOS is being updated August 15th, 2020 and will require all bots to have a privacy policy (even if it just says you don't collect personal information and has a way to contact you with any privacy concerns). qbot does not have this built in so you will need to add this yourself. 
+
+More info can be found on the [Discord Developers](https://discord.gg/discord-developers) server in [this](https://discord.com/channels/613425648685547541/697489244649816084/728031320625905794) message.
+
 ## 📚 Thanks for reading!
 While you are at it, please subscribe to my Youtube channel. If you need any help with qbot, feel free to join my Discord server.   
 Discord: https://discord.gg/J47m7t4  
