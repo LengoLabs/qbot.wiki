@@ -3,18 +3,19 @@
 ❤️ **Please support qbot by subscribing to the creator's Youtube channel. It's free and helps them grow their channel tremendously.**   
 ➡️ https://youtube.com/c/Lengo
 
-## ➕ Clone the bot.
-Begin by heading to your VPS' console and install the latest version of qbot by running this command: `git clone https://github.com/yogurtsyum/qbot.git`
-
-Next, head to the qbot directory by running this command: `cd qbot`
-
-## 🔍 Download the dependencies.
+## 🖥️ Download the dependencies. (part 1)
 There is some software you'll need to install to follow this setup guide. They are listed below.
 
 - [Node.js & npm](https://nodejs.org/en/download/)
 - [Git](https://git-scm.com/downloads)
 
-Next you'll need to install the dependencies of qbot itself. To do this, run the command `npm i`.
+## ➕ Clone the bot.
+Begin by heading to your VPS' console and install the latest version of qbot by running this command: `git clone https://github.com/yogurtsyum/qbot.git`
+
+Next, head to the qbot directory by running this command: `cd qbot`
+
+## 🔍 Download the dependencies. (part 2)
+Next you'll need to install the dependencies. To do this, run the command `npm i`.
 
 ## 🚀 Start editing the config.
 To do this, create the `.env` file.
