@@ -10,8 +10,8 @@ Next, head to the qbot directory by running this command: `cd qbot`
 
 ## 🔍 Download the dependencies.
 There is some software you'll need to install to follow this setup guide. They are listed below.  
-- [Node.js & npm](https://nodejs.org/en/download/)
-- [Git](https://git-scm.com/downloads)
+- [Node.js & npm](https://nodejs.org/en/download/)  
+- [Git](https://git-scm.com/downloads)  
 Next you'll need to install the dependencies of qbot itself. To do this, run the command `npm i`.
 
 ## 🚀 Start editing the config.
