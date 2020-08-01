@@ -4,7 +4,7 @@
 ➡️ https://youtube.com/c/Lengo
 
 ## 🖥️ Download the dependencies. (part 1)
-There is some software you'll need to install to follow this setup guide. They are listed below.
+There is some software you'll need to install on the host machine to follow this setup guide. They are listed below.
 
 - [Node.js & npm](https://nodejs.org/en/download/)
 - [Git](https://git-scm.com/downloads)
