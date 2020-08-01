@@ -1,3 +1,5 @@
+> **This page is outdated and will be updated soon.**
+
 # Common Errors
 If you get an error, you might want to see if it is on the list below because there might be instructions on how to fix it.
 
