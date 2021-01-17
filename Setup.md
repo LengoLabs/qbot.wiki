@@ -1,7 +1,7 @@
 👋 Welcome! These instructions include setup + hosting for qbot on repl.it.
 
 ❤️ **Please support qbot by subscribing to the creator's Youtube channel. It's free and helps them grow their channel tremendously.**   
-➡️ https://youtube.com/c/Lengo
+➡️ [https://youtube.com/c/Lengo](https://youtube.com/c/Lengo)
 
 ## 🌵 Create a repl.it account.
 First step is to create an account at [https://repl.it](https://repl.it). To do this, head to [https://repl.it/signup](https://repl.it/signup) and sign up.
@@ -15,25 +15,25 @@ Then set the language to "Nodejs" and click on "Create Repl".
 
 ![Example](https://i.gyazo.com/044630fb8d346bc4ae2a486430e7e031.gif)
 
-Go to the "Shell" tab above the logs box on the right side of the page.
+Right click in the editor and click on "Command Palette". Then search and select "Open Shell".
 
-![Example](https://i.gyazo.com/8afe31684b3022e39170c17278725a50.gif)
+![Example](https://i.gyazo.com/bdf5f8fc51237b01df9fbca76ecf4c28.gif)
 
 Next, download qbot to your project in the shell (the bottom right of the screen) with `git clone https://github.com/yogurtsyum/qbot.git`.
 
-![Example](https://i.gyazo.com/7b09a0aecc721a815409333e5b425f11.gif)
+![Example](https://i.gyazo.com/37cf742b03fd8618e5e4b5fe3e9c4686.gif)
 
 Move the qbot files out of the qbot folder and instead into the main app directory with `mv ./qbot/* ./`.
 
-![Example](https://i.gyazo.com/9c38deb6595572fdd3d3a197ec984ffb.giff)
+![Example](https://i.gyazo.com/67dab69142c26c75ee18f7e00c41d9f0.gif)
 
 Finally, delete the unnecessary qbot folder by clicking the 3 dots to the right of the qbot folder under "Files" and selecting "Delete". When prompted, confirm deleting the folder by clicking "Yes, delete this folder".
 
-![Example](https://i.gyazo.com/43a98a0af82f0f13528baba33ee9386f.gif)
+![Example](https://i.gyazo.com/f215e2c2aefd11498092ea24a3a33505.gif)
 
 Congratulations! You have officially installed qbot onto your repl. Continue with the instructions below to set it up.
 
-## 🔑 Start editing the credential config.
+## 🚀 Start editing the config.
 To do this, create the `.env` file by clicking the "Add file" icon to the right of "Files".
 
 ![Example](https://i.gyazo.com/3fe59b407d0121976b9dc536a7212ba5.gif)
@@ -42,12 +42,17 @@ Then, paste the text below into the file:
 
 ```
 token=
+prefix=
 cookie=
+groupId=
+maximumRank=
+logchannelid=
+shoutchannelid=
 ```
 
 Then fill out the fields. There are instructions below for what to put for each field.
 
-### 🔒 token
+### 🔑 token
 To find this, head to https://discordapp.com/developers and login with Discord (if prompted to). Then click New Application at the top right. 
 
 ![Example](https://i.gyazo.com/7d2119ba9f7dd9396c976b3a14d0e293.png)
@@ -82,21 +87,19 @@ Please note that by sharing this with qbot, you are giving the qbot code full ac
 
 ![Example](https://i.gyazo.com/a6f0d065d94470b965b7e36fc4eb144f.png)
 
+### 🏷️ prefix
+What do you want to be the prefix for your commands? It can be anything.
+
 ### 🍪 cookie
-To find this, you need to create a bot account at https://roblox.com in an incognito tab (because logging out invalidates the cookie) and give it a rank that can manage roles in your group. Then, right click anywhere and click Inspect Element or Inspect. At the top of the code that popped up you will see some tabs like Elements and Console. For this, you will need to go to Application. If you don't see it, click the >> and then Application. Then, on the left side of the Inspect Element popup, click the arrow by Cookies. Then, select https://web.roblox.com - you will then see some information. Next, copy the value of .ROBLOSECURITY.
+To find this, you need to create a bot account at https://roblox.com in an incognito tab (because logging out invalidates the cookie) and give it a rank that can manage roles in your group. Then, right click anywhere and click Inspect Element or Inspect. At the top of the code that popped u you will see some tabs like Elements and Console. For this, you will need to go to Application. If you don't see it, click the >> and then Application. Then, on the left side of the Inspect Element popup, click the arrow by Cookies. Then, select https://web.roblox.com - you will then see some information. Next, copy the value of .ROBLOSECURITY.
 
 Please note that by sharing this with qbot, you are giving the qbot code full access to the bot account you just created. Next, do not log out of Roblox. Simply close the tab. Once you start qbot, you will be automatically logged out of the bot account. Never share your cookie with anyone! It gives them full access to your bot account.
 
-## 🚀 Start editing the config.
-To do this, open the `config.js` file. Then fill out the fields. There are instructions below for what to put for each field.
-
 ### 🍭 groupId
 To find this, go to your group page and copy the small string of numbers in the link.
-### 🏷️ prefix
-What do you want to be the prefix for your commands? It can be anything.
 ### 🔢 maximumRank
 What do you want the maximum rank number that qbot can rank to, to be? It can't be above the Roblox bot's rank number.
-### 📜 logChannelId
+### 📜 logchannelid
 If you don't want a log channel, type "false". Otherwise, follow the following instructions to set a log channel.  
 To do this you will need to first enable Developer Mode if it isn't already by first going into User Settings.
 
@@ -113,15 +116,11 @@ Next, enable "Developer Mode" at the bottom.
 Next, exit out of settings right click on the channel you'd like qbot to log ranking actions in and click Copy ID.
 
 ![Example](https://i.gyazo.com/185225fded6e3a7eeba6936c08ebc46f.png)
-### 📣 shoutChannelId
-Follow the same instructions as the "logChannelId" step, but instead of right clicking the ranking log channel, right click the channel you'd like qbot to log shout messages in.
-### 🔗 auditLogChannelId
-Follow the same instructions as the "logChannelId" step, but instead of right clicking the ranking log channel, right click the channel you'd like qbot to log shout messages in.
-### 📚 Other values
-For other values not listed above, you can either not change them or change them based on what their name implies should be put in that value.
+### 📣 shoutchannelid
+Follow the same instructions as the previous step "What is the Discord log channel ID?", but instead of right clicking the ranking log channel, right click the channel you'd like qbot to log shout messages in.
 
 ## 🚪 Invite your bot.
-Inviting the bot is easy. Just head back to the application page on https://discordapp.com/developers and click OAuth2 on the side. 
+Inviting the bot is easy. Just head back to the application page on [https://discord.com/developers](https://discord.com/developers) and click OAuth2 on the side. 
 
 ![Example](https://i.gyazo.com/e043e1c5049226c972960c5bb299c399.png)
 
@@ -171,7 +170,7 @@ Support Server: https://discord.gg/J47m7t4
 You can change your bot's activity by editing the `bot-status.json` file. First replace the `false` to `true` on the second line to enable the activity feature under the `activity` option. Then you can replace the `PLAYING` on the third line under the `activitytype` option to either `PLAYING`, `STREAMING`, `LISTENING`, or `WATCHING`. Then change the `Roblox` on the fourth line under the `activitytext` option to the activity text (playing ...). Finally, (only if you set `activitytype` to `STREAMING`) change the `https://twitch.tv/roblox` on the fifth line under the `activityurl` option to the URL of the Twitch stream.
 
 ## 🔨 Discord API TOS
-Please note that Discord has a TOS for its API: https://discord.com/developers/docs/legal
+Please note that Discord has a TOS for its API: [https://discord.com/developers/docs/legal](https://discord.com/developers/docs/legal)
 
 This TOS is being updated August 15th, 2020 and will require all bots to have a privacy policy (even if it just says you don't collect personal information and has a way to contact you with any privacy concerns). qbot does not have this built in so you will need to add this yourself. 
 
@@ -179,6 +178,6 @@ More info can be found on the [Discord Developers](https://discord.gg/discord-de
 
 ## 📚 Thanks for reading!
 While you are at it, please subscribe to my Youtube channel. If you need any help with qbot, feel free to join my Discord server.   
-Discord: https://discord.gg/J47m7t4  
-Youtube: https://www.youtube.com/c/Lengo   
+Discord: [https://lengo.dev/discord](https://lengo.dev/discord)  
+Youtube: [https://youtube.com/c/Lengo](https://youtube.com/c/Lengo)   
 If you need any help, there are a ton of helpful people on my Discord that can help you out.
