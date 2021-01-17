@@ -19,9 +19,7 @@ Go to the "Shell" tab above the logs box on the right side of the page.
 
 ![Example](https://i.gyazo.com/8afe31684b3022e39170c17278725a50.gif)
 
-Next, download qbot to your project in the shell (the bottom right of the screen) with `git clone https://github.com/yogurtsyum/qbot.git`.
-
-![Example](https://i.gyazo.com/7b09a0aecc721a815409333e5b425f11.gif)
+Next, download qbot to your project in the shell (the bottom right of the screen) with `git clone -b v6-beta https://github.com/yogurtsyum/qbot.git`.
 
 Move the qbot files out of the qbot folder and instead into the main app directory with `mv ./qbot/* ./`.
 
