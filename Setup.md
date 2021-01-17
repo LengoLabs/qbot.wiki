@@ -17,19 +17,19 @@ Then set the language to "Nodejs" and click on "Create Repl".
 
 Go to the "Shell" tab above the logs box on the right side of the page.
 
-![Example](https://i.gyazo.com/2f543b5f9ba2ba27d599f2f581d0451f.gif)
+![Example](https://i.gyazo.com/8afe31684b3022e39170c17278725a50.gif)
 
 Next, download qbot to your project in the shell (the bottom right of the screen) with `git clone https://github.com/yogurtsyum/qbot.git`.
 
-![Example](https://i.gyazo.com/37cf742b03fd8618e5e4b5fe3e9c4686.gif)
+![Example](https://i.gyazo.com/7b09a0aecc721a815409333e5b425f11.gif)
 
 Move the qbot files out of the qbot folder and instead into the main app directory with `mv ./qbot/* ./`.
 
-![Example](https://i.gyazo.com/67dab69142c26c75ee18f7e00c41d9f0.gif)
+![Example](https://i.gyazo.com/9c38deb6595572fdd3d3a197ec984ffb.giff)
 
 Finally, delete the unnecessary qbot folder by clicking the 3 dots to the right of the qbot folder under "Files" and selecting "Delete". When prompted, confirm deleting the folder by clicking "Yes, delete this folder".
 
-![Example](https://i.gyazo.com/f215e2c2aefd11498092ea24a3a33505.gif)
+![Example](https://i.gyazo.com/43a98a0af82f0f13528baba33ee9386f.gif)
 
 Congratulations! You have officially installed qbot onto your repl. Continue with the instructions below to set it up.
 
