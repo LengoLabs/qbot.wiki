@@ -118,6 +118,8 @@ Next, exit out of settings right click on the channel you'd like qbot to log ran
 Follow the same instructions as the "logChannelId" step, but instead of right clicking the ranking log channel, right click the channel you'd like qbot to log shout messages in.
 ### 🔗 auditLogChannelId
 Follow the same instructions as the "logChannelId" step, but instead of right clicking the ranking log channel, right click the channel you'd like qbot to log shout messages in.
+### 📝 verificationChecks
+Put `true` if you want qbot to check the rank of the user's verified roblox account (uses Bloxlink and RoVer API) and make sure it's not above or the same as the target user's rank, and `false` otherwise.
 ### 📚 Other values
 For other values not listed above, you can either not change them or change them based on what their name implies should be put in that value.
 
