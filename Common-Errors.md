@@ -1,3 +1,8 @@
+## Documentation Moved
+https://docs.lengolabs.com
+
+---
+
 > **This page is outdated and will be updated soon.**
 
 # Common Errors
