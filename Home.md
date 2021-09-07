@@ -1,2 +1,2 @@
 # Documentation Moved
-https://docs.lengolabs.com/qbot/setup
+https://docs.lengolabs.com/
