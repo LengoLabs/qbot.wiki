@@ -1,13 +1,2 @@
 ## Documentation Moved
 https://docs.lengolabs.com
-
----
-
-Welcome to the qbot wiki!
-
-Click a page below to go to it:
-
-
-[Setup](https://github.com/yogurtsyum/qbot/wiki/Setup)
-
-[Common Errors](https://github.com/yogurtsyum/qbot/wiki/Common-Errors)
